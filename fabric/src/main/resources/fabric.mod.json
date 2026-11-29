@@ -1,0 +1,31 @@
+{
+    "schemaVersion": 1,
+    "id": "gluon",
+    "version": "3.0.0",
+    "name": "Gluon",
+    "description": "High-performance clean-room optimization suite for Minecraft 26.3.",
+    "authors": [
+        "AshPapi"
+    ],
+    "license": "MIT",
+    "icon": "gluon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "net.ashpapi.gluon.fabric.GluonFabric"
+        ],
+        "client": [
+            "net.ashpapi.gluon.fabric.client.GluonFabricClient"
+        ]
+    },
+    "mixins": [
+        "gluon.mixins.json",
+        "gluon.fabric.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.20.1",
+        "fabric-api": "*",
+        "minecraft": "~26.3",
+        "java": ">=25"
+    }
+}

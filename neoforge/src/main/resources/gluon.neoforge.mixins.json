@@ -1,0 +1,45 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "net.ashpapi.gluon.neoforge.mixin",
+    "compatibilityLevel": "JAVA_25",
+    "priority": 1500,
+    "mixinPriority": 1500,
+    "plugin": "net.ashpapi.gluon.mixin.GluonMixinPlugin",
+    "mixins": [
+        "blockentity.NeoForgeBaseContainerEpochMixin",
+        "blockentity.NeoForgeFastFurnaceSleepMixin",
+        "blockentity.NeoForgeFastHopperMixin",
+        "chunk.NeoForgeTicketStorageAccessor",
+        "core.CompoundTagNeoForgeMixin",
+        "crafting.IngredientAccessor",
+        "crafting.NeoForgeRecipeMapMixin",
+        "entity.NeoEntityFastFluidMixin",
+        "entity.NeoEntityFluidInteractionMixin",
+        "explosion.NeoForgeServerExplosionMixin",
+        "memory.BlockCapabilityAccessor",
+        "memory.CapabilityHooksCompactMixin",
+        "memory.EntityCapabilityAccessor",
+        "memory.ItemCapabilityAccessor",
+        "memory.RegisterCapabilitiesEventTrackMixin",
+        "poi.NeoForgeSectionStorageMixin",
+        "worldgen.NeoForgeDebugLevelSourceMixin"
+    ],
+    "client": [
+        "client.NeoForgeModelManagerMemoryMixin",
+        "client.NeoForgeSessionSearchTreesMixin",
+        "render.NeoForgeBlockEntityRenderDispatcherEbeMixin",
+        "render.NeoForgeBlockEntityRenderDispatcherMixin",
+        "render.NeoForgeBlockModelRenderStateMixin",
+        "render.NeoForgeMoreBlockCullingMixin",
+        "render.PoseStackGuardMixin",
+        "render.SectionCompilerEbeMixin",
+        "render.StaticBlockEntityRenderMixin"
+    ],
+    "mixinextras": {
+        "minVersion": "0.5.0"
+    },
+    "injectors": {
+        "defaultRequire": 1
+    }
+}
