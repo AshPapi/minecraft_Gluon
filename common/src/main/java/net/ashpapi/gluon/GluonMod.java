@@ -11,7 +11,7 @@ public final class GluonMod {
 
     public static final String MODID = "gluon";
     public static final String MOD_NAME = "Gluon";
-    public static final String MOD_VERSION = "3.0.0";
+    public static final String MOD_VERSION = "3.0.1";
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_NAME);
 
     private GluonMod() {}

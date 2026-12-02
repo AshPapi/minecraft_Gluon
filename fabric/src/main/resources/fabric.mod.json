@@ -1,7 +1,7 @@
 {
     "schemaVersion": 1,
     "id": "gluon",
-    "version": "3.0.0",
+    "version": "3.0.1",
     "name": "Gluon",
     "description": "High-performance clean-room optimization suite for Minecraft 26.3.",
     "authors": [

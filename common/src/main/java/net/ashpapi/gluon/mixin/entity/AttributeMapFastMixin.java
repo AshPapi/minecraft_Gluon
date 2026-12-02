@@ -1,7 +1,6 @@
 package net.ashpapi.gluon.mixin.entity;
 
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
-import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet;
 import java.util.Collection;
 import java.util.Map;
@@ -25,7 +24,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 @Mixin(value = AttributeMap.class, priority = 1500)
 public abstract class AttributeMapFastMixin {
 
-    @Shadow @Final @Mutable
+    @Shadow @Final
     private Map<Holder<Attribute>, AttributeInstance> attributes;
 
     @Shadow @Final @Mutable
@@ -45,11 +44,6 @@ public abstract class AttributeMapFastMixin {
 
     @Inject(method = "<init>", at = @At("RETURN"))
     private void gluon$useReferenceCollections(AttributeSupplier supplier, CallbackInfo ci) {
-        if (!(this.attributes instanceof Reference2ObjectOpenHashMap)) {
-            this.attributes = this.attributes.isEmpty()
-                    ? new Reference2ObjectOpenHashMap<>(4)
-                    : new Reference2ObjectOpenHashMap<>(this.attributes);
-        }
         if (!(this.attributesToSync instanceof ReferenceOpenHashSet)) {
             this.attributesToSync = this.attributesToSync.isEmpty()
                     ? new ReferenceOpenHashSet<>(0)
